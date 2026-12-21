@@ -10,5 +10,5 @@ Husli Android app downloads.
 
 ## Apps
 
-- **YourIP v1.0.0** — [Release: yourip-v1.0.0](https://github.com/martinonyisi/husli-apps/releases/tag/yourip-v1.0.0)
+- **YourIP v1.0.0** — [Release: yourip-v1.0.0](https://github.com/martinonyisi/husli-apps/releases/tag/yourip-v1.0.0) · [Direct APK: yourip.apk](https://github.com/martinonyisi/husli-apps/releases/download/yourip-v1.0.0/yourip.apk)
 - **The Lost Canon v1.0.0** — [Release: lost-canon-v1.0.0](https://github.com/martinonyisi/husli-apps/releases/tag/lost-canon-v1.0.0)
